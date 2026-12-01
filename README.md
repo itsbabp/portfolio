@@ -83,4 +83,4 @@ Then open <http://localhost:8000>.
 
 ## Credits
 
-Code & Photographs &copy; 2026 Jacob. All rights reserved. You are welcome to view the code to see how it works, but please do not copy or reuse it without permission.
+Jacobs Photos &copy; 2026. All rights reserved. You are welcome to view the code to see how it works, but please do not copy or reuse it without permission.
