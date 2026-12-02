@@ -50,13 +50,6 @@ export const NAV = [
   ['Contact', 'contact/'],
 ];
 
-
-/* ---------- the quote under the hero ---------- */
-export const MANIFESTO = {
-  label: '(Manifesto)',
-  quote: "Photography is how I slow things down. Stage lights, quiet ponds, streets I only pass through once: I'm just trying to keep the *good moments* from slipping away.",   /* placeholder: write your own */
-};
-
 /* ---------- projects ("worlds") ---------- */
 export const WORK = {
   label: 'Selected work',
@@ -120,11 +113,6 @@ export const WORK = {
 export const GALLERY = {
   label: 'Gallery',
   unit: 'frames',          /* the count on the right reads "11 frames" */
-  view: 'ring',            /* what people see first: 'ring', 'wall' or 'sheet' (contact sheet) */
-  ringScreens: 4,          /* how much scrolling it takes to turn the ring all the way round (in screens) */
-  drift: 3,                /* the ring's slow idle spin, in degrees per second. 0 = off */
-  ratio: 0.8,              /* shape of each plate in the ring: width divided by height (0.8 = portrait 4:5) */
-  perspective: 1700,       /* smaller = the ring looks deeper */
   photos: [
     { src:"ruler-of-my-heart", title:"Ruler Of My Heart", alt:"Two dancers in red, one dipping the other, against a black stage", exif:"f/5.6 · 1/200s · ISO 100", w:3000, h:2000 },
     { src:"cls-80-showcase-1", title:"CLS 80 Showcase I", alt:"A dancer in a red costume with arms raised against a black background", w:1914, h:3000 },
@@ -145,17 +133,12 @@ export const ABOUT = {
   label: 'About',
   title: "Hi, I'm *Jacob.*",
   portrait: { src: 'portrait', thumb: 'images/portrait.webp', alt: 'Jacob standing on a city street at night', w: 1200, h: 1600 },
-  lede: 'I like taking photos for fun: theatre productions, landscapes, portraits and whatever else catches my eye around Adelaide.',
-  words: ['Theatre', 'Travel', 'Wildlife', 'Portraits'],   /* the sliding strip of words */
-  tiles: ['kite', 'castle', 'ducks-06'],                    /* small tilted photos floating around the title (names from images/) */
-  shoot: [   /* "What I shoot": label, a short note, and the photo that appears */
-    { label: 'Theatre', note: 'Stage lights and rehearsals', photo: 'cls-80-showcase-1' },
-    { label: 'Travel', note: 'Trips and cities', photo: 'castle' },
-    { label: 'Wildlife', note: 'Ducks, mostly', photo: 'ducks-06' },
-    { label: 'Portraits', note: 'People, in good light', photo: 'portrait', thumb: 'images/portrait.webp' },
+  text: [   /* one line per paragraph */
+    'I like taking photos for fun: theatre productions, landscapes, portraits and whatever else catches my eye around Adelaide.',
+    'Thanks for stopping by.',
   ],
-  gear: [['Camera', 'Canon 200D II'], ['Lens', 'EF-S 55-250mm f/4-5.6 IS STM']],
-  based: 'Adelaide, South Australia',
+  quote: "Photography is how I slow things down. Stage lights, quiet ponds, streets I only pass through once: I'm just trying to keep the *good moments* from slipping away.",   /* placeholder: write your own */
+  facts: [['Based in', 'Adelaide, South Australia'], ['Shoots with', 'Canon 200D II, EF-S 55-250mm f/4-5.6 IS STM']],
 };
 
 /* ---------- contact ---------- */
@@ -173,21 +156,23 @@ export const CONTACT = {
 /* ---------- home page: today's frame and the list of rooms ---------- */
 export const HOME = {
   title: 'Jacob, photographer in Adelaide',   /* read by screen readers and search engines */
+  heading: 'Jacob',                            /* the big name in the middle */
+  tagline: 'Photographer in Adelaide',         /* the line under it */
+  projectsLabel: 'View projects',
+  clientsLabel: 'Clients',                     /* the button next to it that opens SITE.clients */
+  galleryLabel: 'Gallery',                     /* the label on the right-hand tile for photos that aren't in a project */
   scrollHint: 'Scroll',
-  viewProject: 'View project',
-  viewGallery: 'View gallery',
-  clients: 'Clients',                          /* the button in the middle that opens SITE.clients */
-  /* As you scroll, the photo on the left (from the gallery or from a project), the details in the middle and, on the right,
-     the project it belongs to. photo = a file name in images/. title = shown in the middle. tag = the second chip.
-     project = the id of a project in WORK (leave it out if the photo isn't in a project). */
+  /* As you scroll, the photo on the left changes (a photo from the gallery or from a project) and, on the right,
+     the project it belongs to. photo = a file name in images/. project = the id of a project in WORK
+     (leave it out if the photo isn't in a project: the right-hand tile then says "Gallery"). */
   showcase: [
-    { photo: 'ruler-of-my-heart', title: 'Ruler Of My Heart', tag: 'Theatre' },
-    { photo: 'japan-07', title: 'Robot statue', tag: 'Travel', project: 'japan-2025' },
-    { photo: 'kite', title: 'Kite', tag: 'Theatre' },
-    { photo: 'ducks-06', title: 'Three ducks', tag: 'Wildlife', project: 'ducks' },
-    { photo: 'hallelujah', title: 'Hallelujah', tag: 'Theatre' },
-    { photo: 'japan-02', title: 'Mirrored sculptures', tag: 'Travel', project: 'japan-2025' },
-    { photo: 'castle', title: 'Castle', tag: 'Travel' },
-    { photo: 'new-york-new-york-2', title: 'New York, New York', tag: 'Theatre' },
+    { photo: 'ruler-of-my-heart' },
+    { photo: 'japan-07', project: 'japan-2025' },
+    { photo: 'kite' },
+    { photo: 'ducks-06', project: 'ducks' },
+    { photo: 'hallelujah' },
+    { photo: 'japan-02', project: 'japan-2025' },
+    { photo: 'castle' },
+    { photo: 'new-york-new-york-2' },
   ],
 };
